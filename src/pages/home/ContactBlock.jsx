@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 import MapEmbed from "../../components/MapEmbed";
 
 export default function ContactBlock() {
@@ -33,7 +34,7 @@ export default function ContactBlock() {
                   <circle cx="12" cy="10" r="3" />
                 </svg>
                 <div>
-                  <strong>Dirección:</strong>
+                  <strong>{t("contact.addressLabel")}</strong>
                   <span>{t("contact.address")}</span>
                 </div>
               </li>
@@ -51,10 +52,10 @@ export default function ContactBlock() {
                 </svg>
                 <div>
                   <strong>{t("contact.phoneLabel")}:</strong>
-                  <a href="tel:938315658">93 831 56 58</a>
+                  <span>93 831 56 58</span>
                 </div>
               </li>
-              <li>
+              <li className="contact-block__item--email">
                 <svg
                   width="20"
                   height="20"
@@ -67,12 +68,13 @@ export default function ContactBlock() {
                   <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                   <polyline points="22,6 12,13 2,6" />
                 </svg>
-                <div>
+                <div className="contact-block__item-text">
                   <strong>{t("contact.emailLabel")}:</strong>
-                  <a href="mailto:autoescolaxarau@gmail.com">
-                    autoescolaxarau@gmail.com
-                  </a>
+                  <span>autoescolaxarau@gmail.com</span>
                 </div>
+                <Link to="/contactar" className="btn btn-primary">
+                  {t("contact.contactButton")}
+                </Link>
               </li>
               <li>
                 <svg

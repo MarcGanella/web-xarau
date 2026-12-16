@@ -393,8 +393,50 @@
   transition: color 0.2s;
 }
 
-.contact-block__list li a:hover {
+.contact-block__list li a:not(.btn):hover {
   color: var(--brand-600);
+}
+
+/* Email item con botón a la derecha */
+.contact-block__item--email {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-block__item-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.contact-block__item--email .btn {
+  margin-left: auto;
+  white-space: nowrap;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.contact-block__item--email .btn:hover,
+.contact-block__item--email .btn:focus,
+.contact-block__item--email .btn:focus-visible,
+.contact-block__item--email .btn:active,
+.contact-block__item--email .btn:visited {
+  color: #fff;
+}
+
+@media (max-width: 580px) {
+  .contact-block__item--email {
+    gap: 16px;
+  }
+
+  .contact-block__item--email .btn {
+    width: 100%;
+    max-width: none;
+  }
 }
 
 .contact-block__map {

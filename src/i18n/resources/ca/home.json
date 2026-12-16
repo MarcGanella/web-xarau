@@ -51,13 +51,27 @@
     }
   },
   "contact": {
-    "title": "Informa’t! Contacta amb nosaltres",
+    "title": "Informa't! Contacta amb nosaltres",
     "p": "Estem a la teva disposició per a dubtes sobre cursos, horaris o preus.",
     "address": "C/ Magí Ramentol, 13 · 08191 Rubí",
+    "addressLabel": "Direcció",
     "phoneLabel": "Telèfon",
     "emailLabel": "Email",
     "hoursLabel": "Horari",
-    "callNow": "Truca ara"
+    "callNow": "Truca ara",
+    "contactButton": "Contacta"
+  },
+  "contactForm": {
+    "title": "Formulari de contacte",
+    "subtitle": "Omple el formulari i ens posarem en contacte amb tu el més aviat possible.",
+    "name": "Nom",
+    "phone": "Telèfon",
+    "email": "Email",
+    "message": "Missatge",
+    "submit": "Enviar missatge",
+    "success": "S'ha obert el teu client de correu. Si us plau, envia el missatge des d'allà.",
+    "errorRequired": "Aquest camp és obligatori",
+    "errorEmail": "Introdueix un email vàlid"
   },
   "about": {
     "title": "Qui som",

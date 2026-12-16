@@ -6,6 +6,7 @@ import Footer from "./components/Footer/Footer";
 
 // Páginas
 import Home from "./pages/Home.jsx";
+import Contactar from "./pages/Contactar.jsx";
 import ZonasExamen from "./components/ZonasExamen/ZonasExamen.jsx";
 import ZonaDetalle from "./components/ZonasExamen/ZonaDetalle.jsx";
 
@@ -44,6 +45,7 @@ export default function App() {
         <main className="page">
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/contactar" element={<Contactar />} />
             <Route path="/zonas" element={<ZonasExamen />} />
             <Route path="/zonas/:slug" element={<ZonaDetalle />} />
 
