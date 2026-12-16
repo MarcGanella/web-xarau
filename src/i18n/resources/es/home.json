@@ -54,10 +54,24 @@
     "title": "¡Infórmate! Contacta con nosotros",
     "p": "Estamos a tu disposición para dudas sobre cursos, horarios o precios.",
     "address": "C/ Magí Ramentol, 13 · 08191 Rubí",
+    "addressLabel": "Dirección",
     "phoneLabel": "Teléfono",
     "emailLabel": "Email",
     "hoursLabel": "Horario",
-    "callNow": "Llamar ahora"
+    "callNow": "Llamar ahora",
+    "contactButton": "Contactar"
+  },
+  "contactForm": {
+    "title": "Formulario de contacto",
+    "subtitle": "Rellena el formulario y nos pondremos en contacto contigo lo antes posible.",
+    "name": "Nombre",
+    "phone": "Teléfono",
+    "email": "Email",
+    "message": "Mensaje",
+    "submit": "Enviar mensaje",
+    "success": "Se ha abierto tu cliente de correo. Por favor, envía el mensaje desde allí.",
+    "errorRequired": "Este campo es obligatorio",
+    "errorEmail": "Introduce un email válido"
   },
   "about": {
     "title": "Quiénes somos",
