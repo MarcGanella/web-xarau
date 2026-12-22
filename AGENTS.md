@@ -11,7 +11,7 @@ Estas instrucciones se aplican a todo el repositorio `MarcGanella/web-xarau`, la
 
 - `main` es producción. Nunca la modifiques directamente. Sin autorización expresa, no hagas commits, push, merges, eliminación de ramas, despliegues ni cambios en GitHub Actions.
 - Mantén JavaScript y JSX. No introduzcas TypeScript ni otros frameworks sin autorización. Antes de añadir una dependencia, justifica su necesidad y comprueba si el proyecto ya ofrece una solución sencilla.
-- Hay avisos de npm pendientes de auditoría. No ejecutes `npm audit fix --force` ni actualices dependencias automáticamente sin autorización. Distingue las dependencias de ejecución de las herramientas de desarrollo al evaluar los avisos.
+- No ejecutes `npm audit fix --force` ni actualices dependencias automáticamente sin autorización. Distingue las dependencias de ejecución de las herramientas de desarrollo al evaluar los avisos.
 
 ## Arquitectura y navegación actuales
 
@@ -68,10 +68,10 @@ Preserva la identidad de Autoescola Xarau y el verde corporativo **#007A33**. Ma
 
 ## Comprobaciones y despliegue
 
-- Desde la raíz, usa una versión de Node compatible con el Vite fijado en el lockfile (`^20.19.0 || >=22.12.0`). En un entorno limpio, `npm ci` reproduce la instalación del workflow. No reinstales dependencias para una revisión documental.
+- Usa Node.js 24 LTS. Desde la raíz, `nvm install` y `nvm use` seleccionan la versión exacta de `.nvmrc` que también usa GitHub Actions. Mantén `engines.node` coherente en ambos manifiestos. En un entorno limpio, `npm ci` reproduce la instalación del workflow. No reinstales dependencias para una revisión documental.
 - `npm run dev` inicia Vite. Ejecuta `npm run lint` y verifica la compilación con `npm run build` después de cada modificación relevante de la aplicación. `npm run preview` permite revisar el resultado bajo `/web-xarau/`. No hay un script `test` definido.
 - Según el alcance, prueba teclado, menú móvil, anclas, ES/CA, enlaces y recarga directa de rutas internas. En zonas, cubre los tres filtros, búsqueda sin resultados, ficha válida y desconocida. En contacto, comprueba la validación y el borrador sin enviar mensajes. Revisa los mapas y el estado sin clave sin exponerla.
 - Revisa `git diff --check`, el diff y `git status --short --branch`. Comprueba también los archivos nuevos sin seguimiento. Informa de comprobaciones omitidas y de cualquier fallo que no puedas resolver dentro del alcance.
-- Producción se publica en [GitHub Pages](https://marcganella.github.io/web-xarau/). Respeta `base: "/web-xarau/"` en `vite.config.js`, el `basename` del router y la copia de `dist/index.html` a `dist/404.html` para accesos directos. El script de compilación usa `cp` y el workflow repite la copia.
-- `.github/workflows/deploy-pages.yml` se activa con push a `main` o manualmente. Usa Node 20, `npm ci`, el secreto de Maps durante la compilación y el artefacto `dist/`. El trabajo de publicación exige `refs/heads/main`. No edites `dist/` a mano.
+- Producción se publica en [GitHub Pages](https://marcganella.github.io/web-xarau/). Respeta `base: "/web-xarau/"` en `vite.config.js`, el `basename` del router y la copia de `dist/index.html` a `dist/404.html` que genera `npm run build` para accesos directos. El workflow verifica que ambos archivos coinciden. No edites `dist/` a mano.
+- En `.github/workflows/deploy-pages.yml`, la ejecución manual desde `MarcG` valida instalación, lint y compilación sin el secreto de Maps ni publicación. Solo un push a `main` proporciona la clave al paso de compilación de producción, sube `dist/` y permite desplegar. Fija las acciones por SHA completo verificado y anota su versión.
 - Aprovecha las convenciones de componentes, rutas e idiomas de `.github/copilot-instructions.md`. Su indicación de ejecutar `npm run deploy` invoca `gh-pages` y queda fuera del flujo habitual de GitHub Actions. No la ejecutes como comprobación.
