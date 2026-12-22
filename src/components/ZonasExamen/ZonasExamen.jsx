@@ -18,11 +18,13 @@ export default function ZonasExamen() {
   });
 
   return (
-    <main className="zonas-examen page">
+    <div className="zonas-examen">
       <div className="zonas-examen__header">
         <div className="container">
           <h1>{t("title")}</h1>
-          <p className="zonas-examen__description">{t("description")}</p>
+          <p className="zonas-examen__description">
+            {t("description")}
+          </p>
 
           <div className="zonas-examen__search-container">
             <input
@@ -31,7 +33,7 @@ export default function ZonasExamen() {
               aria-label={t("searchPlaceholder")}
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="search-input"
+              className="form-control search-input"
             />
             <div className="city-filters">
               <button
@@ -69,7 +71,10 @@ export default function ZonasExamen() {
                   <div className="zone-card__content">
                     <h3 className="zone-card__title">{zona.nombre}</h3>
                     <p className="zone-card__description">{zona.descripcion}</p>
-                    <Link to={`/zonas/${zona.slug}`} className="btn btn-detail">
+                    <Link
+                      to={`/zonas/${zona.slug}`}
+                      className="btn btn-secondary btn-detail"
+                    >
                       {t("viewDetail")}
                     </Link>
                   </div>
@@ -83,6 +88,6 @@ export default function ZonasExamen() {
           )}
         </div>
       </div>
-    </main>
+    </div>
   );
 }

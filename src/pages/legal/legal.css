@@ -1,0 +1,15 @@
+.legal-page {
+  padding-block: var(--space-10);
+  min-height: 60vh;
+}
+
+.legal-page p {
+  margin-top: var(--space-4);
+  color: var(--muted-500);
+}
+
+.legal-page__back {
+  display: inline-block;
+  margin-top: var(--space-6);
+  color: var(--brand-600);
+}

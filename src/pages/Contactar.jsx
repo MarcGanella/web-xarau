@@ -67,13 +67,17 @@ export default function Contactar() {
   };
 
   return (
-    <div className="contactar-page page">
+    <div className="contactar-page">
       <div className="container">
         <div className="contactar-wrapper">
-          <h1 className="contactar-title">{t("contactForm.title")}</h1>
-          <p className="contactar-subtitle">{t("contactForm.subtitle")}</p>
+          <h1 className="section-title contactar-title">
+            {t("contactForm.title")}
+          </h1>
+          <p className="section-subtitle contactar-subtitle">
+            {t("contactForm.subtitle")}
+          </p>
 
-          <form className="contact-form" onSubmit={handleSubmit} noValidate>
+          <form className="card contact-form" onSubmit={handleSubmit} noValidate>
             <div className="form-group">
               <label htmlFor="nombre" className="form-label">
                 {t("contactForm.name")} <span className="required">*</span>
@@ -82,7 +86,7 @@ export default function Contactar() {
                 type="text"
                 id="nombre"
                 name="nombre"
-                className={`form-input ${errors.nombre ? "error" : ""}`}
+                className="form-control"
                 value={formData.nombre}
                 onChange={handleChange}
                 required
@@ -105,7 +109,7 @@ export default function Contactar() {
                 type="tel"
                 id="telefono"
                 name="telefono"
-                className={`form-input ${errors.telefono ? "error" : ""}`}
+                className="form-control"
                 value={formData.telefono}
                 onChange={handleChange}
                 required
@@ -130,7 +134,7 @@ export default function Contactar() {
                 type="email"
                 id="email"
                 name="email"
-                className={`form-input ${errors.email ? "error" : ""}`}
+                className="form-control"
                 value={formData.email}
                 onChange={handleChange}
                 required
@@ -152,7 +156,7 @@ export default function Contactar() {
               <textarea
                 id="mensaje"
                 name="mensaje"
-                className={`form-textarea ${errors.mensaje ? "error" : ""}`}
+                className="form-control form-textarea"
                 value={formData.mensaje}
                 onChange={handleChange}
                 rows="6"

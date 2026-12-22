@@ -12,12 +12,16 @@ export default function ZonaDetalle() {
 
   if (!zona) {
     return (
-      <main className="zona-detalle page">
+      <div className="zona-detalle">
         <div className="zona-detalle__breadcrumb">
           <div className="container">
-            <Link to="/">{t("breadcrumb.home")}</Link>
+            <Link className="text-link" to="/">
+              {t("breadcrumb.home")}
+            </Link>
             <span className="separator">/</span>
-            <Link to="/zonas">{t("breadcrumb.zones")}</Link>
+            <Link className="text-link" to="/zonas">
+              {t("breadcrumb.zones")}
+            </Link>
             <span className="separator">/</span>
             <span>{t("notFound.title")}</span>
           </div>
@@ -27,13 +31,13 @@ export default function ZonaDetalle() {
             <h1>{t("notFound.title")}</h1>
             <p>{t("notFound.description")}</p>
             <div className="zona-detalle__back">
-              <Link to="/zonas" className="btn">
+              <Link to="/zonas" className="btn btn-secondary">
                 {t("backButton")}
               </Link>
             </div>
           </div>
         </div>
-      </main>
+      </div>
     );
   }
 
@@ -66,12 +70,16 @@ export default function ZonaDetalle() {
   ];
 
   return (
-    <main className="zona-detalle page">
+    <div className="zona-detalle">
       <div className="zona-detalle__breadcrumb">
         <div className="container">
-          <Link to="/">{t("breadcrumb.home")}</Link>
+          <Link className="text-link" to="/">
+            {t("breadcrumb.home")}
+          </Link>
           <span className="separator">/</span>
-          <Link to="/zonas">{t("breadcrumb.zones")}</Link>
+          <Link className="text-link" to="/zonas">
+            {t("breadcrumb.zones")}
+          </Link>
           <span className="separator">/</span>
           <span>{zona.nombre}</span>
         </div>
@@ -89,7 +97,7 @@ export default function ZonaDetalle() {
                 href={zona.infoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn-info"
+                className="btn btn-secondary btn-info"
               >
                 {t("moreInfo")}
               </a>
@@ -121,6 +129,7 @@ export default function ZonaDetalle() {
                 {dgtLinks.map((link, i) => (
                   <li key={i}>
                     <a
+                      className="text-link"
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -134,12 +143,12 @@ export default function ZonaDetalle() {
           </aside>
 
           <div className="zona-detalle__back">
-            <Link to="/zonas" className="btn">
+            <Link to="/zonas" className="btn btn-secondary">
               {t("backButton")}
             </Link>
           </div>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

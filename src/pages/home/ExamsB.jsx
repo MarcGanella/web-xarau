@@ -7,14 +7,14 @@ export default function ExamsB() {
   const whereItems = t("exams.where.items", { returnObjects: true });
 
   return (
-    <section className="exams-b" aria-labelledby="exams-title">
+    <section className="section exams-b" aria-labelledby="exams-title">
       <div className="container">
-        <h2 id="exams-title" className="exams-b__title">
+        <h2 id="exams-title" className="section-title exams-b__title">
           {t("exams.title")}
         </h2>
 
         <div className="exams-b__grid">
-          <article className="exam-card">
+          <article className="card exam-card">
             <h3 className="exam-card__title">{t("exams.what.h")}</h3>
             <ul className="exam-card__list">
               {whatItems.map((item, i) => (
@@ -23,7 +23,7 @@ export default function ExamsB() {
             </ul>
           </article>
 
-          <article className="exam-card">
+          <article className="card exam-card">
             <h3 className="exam-card__title">{t("exams.where.h")}</h3>
             <ul className="exam-card__list">
               {whereItems.map((item, i) => (

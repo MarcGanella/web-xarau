@@ -94,14 +94,14 @@ export default function Advantages() {
   const items = t("benefits.items", { returnObjects: true });
 
   return (
-    <section className="advantages" aria-labelledby="advantages-title">
+    <section className="section advantages" aria-labelledby="advantages-title">
       <div className="container">
-        <h2 id="advantages-title" className="advantages__title">
+        <h2 id="advantages-title" className="section-title advantages__title">
           {t("benefits.title")}
         </h2>
         <div className="advantages__grid">
           {items.map((item, index) => (
-            <article key={index} className="advantage-card">
+            <article key={index} className="card advantage-card">
               <div className="advantage-card__icon">{icons[index]}</div>
               <h3 className="advantage-card__title">{item.h}</h3>
               <p className="advantage-card__desc">{item.p}</p>

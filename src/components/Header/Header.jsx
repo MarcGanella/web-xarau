@@ -82,7 +82,7 @@ export default function Header() {
         </button>
 
         <nav id="site-nav" className={`nav ${open ? "open" : ""}`}>
-          <div className="container">
+          <div className="nav__content">
             <Link
               to="/#quienes-somos"
               className={

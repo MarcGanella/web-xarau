@@ -7,7 +7,7 @@ export default function AboutUs() {
 
   return (
     <section
-      className="about-us"
+      className="section about-us"
       id="quienes-somos"
       aria-labelledby="about-title"
     >
@@ -32,7 +32,7 @@ export default function AboutUs() {
       <div className="container">
         <div className="about-us__content">
           <div className="about-us__text">
-            <h2 id="about-title" className="about-us__title">
+            <h2 id="about-title" className="section-title about-us__title">
               {t("about.title")}
             </h2>
             <p className="about-us__intro">{t("about.p1")}</p>

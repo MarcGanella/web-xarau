@@ -7,17 +7,19 @@ export default function ContactBlock() {
 
   return (
     <section
-      className="contact-block"
+      className="section contact-block"
       id="contacto"
       aria-labelledby="contact-title"
     >
       <div className="container">
         <div className="contact-block__content">
           <div className="contact-block__info">
-            <h2 id="contact-title" className="contact-block__title">
+            <h2 id="contact-title" className="section-title contact-block__title">
               {t("contact.title")}
             </h2>
-            <p className="contact-block__subtitle">{t("contact.p")}</p>
+            <p className="section-subtitle contact-block__subtitle">
+              {t("contact.p")}
+            </p>
 
             <ul className="contact-block__list">
               <li>
@@ -101,7 +103,7 @@ export default function ContactBlock() {
             </a>
           </div>
 
-          <div className="contact-block__map">
+          <div className="card contact-block__map">
             <MapEmbed address={t("contact.address")} height={400} />
           </div>
         </div>

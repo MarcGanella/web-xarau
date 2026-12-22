@@ -1,52 +1,72 @@
 :root {
-  /* Colores marca XARAU */
+  /* Verde corporativo y tonos complementarios */
+  --brand-700: #1e5a32;
   --brand-600: #007a33;
   --brand-500: #0a8f47;
   --brand-100: #e6f4ec;
+  --brand-line: #d5ecdf;
 
-  /* Colores texto */
+  /* Fondos y bordes */
+  --bg: #fff;
+  --bg-soft: #f8fafb;
+  --bg-tinted: #f8fbf9;
+  --bg-image: #f0f3f5;
+  --line: #e7edf3;
+
+  /* Texto y estados */
   --ink-900: #0e161b;
   --ink-600: #38424b;
   --muted-500: #6b7785;
+  --on-brand: #fff;
+  --error: #e53e3e;
 
-  /* Colores estructura */
-  --line: #e7edf3;
-  --bg: #ffffff;
+  /* Tipografía actual */
+  --font-body: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --font-nav: "Inter", system-ui, Arial, sans-serif;
+  --text-xs: 0.9rem;
+  --text-sm: 0.95rem;
+  --text-base: 1rem;
+  --text-lead: 1.05rem;
+  --text-card: 1.15rem;
+  --text-title: clamp(1.75rem, 4vw, 2.5rem);
 
-  /* Radios */
-  --radius-l: 16px;
-  --radius-m: 12px;
+  /* Espaciado en múltiplos de 4 px */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-section: 80px;
+
+  /* Radios y sombras */
   --radius-s: 8px;
-
-  /* Sombras */
+  --radius-m: 12px;
+  --radius-l: 16px;
   --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.06), 0 4px 10px rgba(0, 0, 0, 0.04);
   --shadow-2: 0 4px 6px rgba(0, 0, 0, 0.07), 0 10px 20px rgba(0, 0, 0, 0.06);
-
-  /* Layout */
-  --container: 1200px;
-  --gutter: 16px;
-  --header-h: 64px;
-
-  /* Transiciones */
+  --shadow-focus: 0 0 0 3px rgba(0, 122, 51, 0.1);
   --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Estructura */
+  --container: 1200px;
+  --gutter: var(--space-4);
+  --header-h: 64px;
 }
 
 @media (min-width: 768px) {
   :root {
-    --header-h: 72px;
-    --gutter: 24px;
+    --header-h: 84px;
+    --gutter: var(--space-6);
   }
 }
 
 @media (min-width: 1200px) {
   :root {
-    --gutter: 32px;
+    --gutter: var(--space-8);
   }
-}
-
-/* Contenedor global */
-.container {
-  max-width: var(--container);
-  margin: 0 auto;
-  padding: 0 var(--gutter);
 }
