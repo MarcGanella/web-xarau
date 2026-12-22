@@ -1,7 +1,12 @@
 {
   "title": "Zonas de examen",
   "description": "Consulta las zonas, mapas y fotos habituales de examen práctico.",
-  "searchPlaceholder": "Filtrar por ciudad o zona",
+  "searchPlaceholder": "Buscar por zona o dirección",
   "viewDetail": "Ver detalle",
-  "noResults": "No se encontraron zonas que coincidan con tu búsqueda."
+  "noResults": "No se encontraron zonas que coincidan con tu búsqueda.",
+  "cities": {
+    "barcelona": "Zonas de Barcelona",
+    "sabadell": "Zonas de Sabadell",
+    "girona": "Zonas de Girona"
+  }
 }

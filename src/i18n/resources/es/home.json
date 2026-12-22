@@ -13,7 +13,7 @@
       },
       {
         "h": "Los mejores profesores",
-        "p": "Profes titulados con años de experiencia para enseñarte a conducir sin complicaciones."
+        "p": "Profesores titulados con años de experiencia para enseñarte a conducir sin complicaciones."
       },
       {
         "h": "Precios asequibles",
@@ -34,18 +34,18 @@
     ]
   },
   "exams": {
-    "title": "Exámenes para permiso de coche (B)",
+    "title": "Exámenes para el permiso de coche (B)",
     "what": {
-      "h": "¿En qué consiste?",
+      "h": "¿En qué consisten?",
       "items": [
-        "Examen teórico: 30 preguntas, máximo 3 fallos, 30 minutos.",
+        "Examen teórico: 30 preguntas, un máximo de 3 fallos y 30 minutos.",
         "Examen de circulación: en vías abiertas, demostrando conocimientos y aptitudes para conducir con seguridad."
       ]
     },
     "where": {
       "h": "¿Dónde se realizan?",
       "items": [
-        "Teórico: Jefatura de Sabadell (carrer de l’Escola Industrial, 9, 2ª planta).",
+        "Teórico: Jefatura de Sabadell (carrer de l’Escola Industrial, 9, 2.ª planta).",
         "Circulación: zonas de examen en Sabadell y Terrassa (consulta «Zonas de examen»)."
       ]
     }
@@ -56,7 +56,7 @@
     "address": "C/ Magí Ramentol, 13 · 08191 Rubí",
     "addressLabel": "Dirección",
     "phoneLabel": "Teléfono",
-    "emailLabel": "Email",
+    "emailLabel": "Correo electrónico",
     "hoursLabel": "Horario",
     "callNow": "Llamar ahora",
     "contactButton": "Contactar"
@@ -66,12 +66,13 @@
     "subtitle": "Rellena el formulario y nos pondremos en contacto contigo lo antes posible.",
     "name": "Nombre",
     "phone": "Teléfono",
-    "email": "Email",
+    "email": "Correo electrónico",
     "message": "Mensaje",
     "submit": "Enviar mensaje",
-    "success": "Se ha abierto tu cliente de correo. Por favor, envía el mensaje desde allí.",
+    "success": "Se ha abierto tu aplicación de correo. Envía el mensaje desde allí.",
     "errorRequired": "Este campo es obligatorio",
-    "errorEmail": "Introduce un email válido"
+    "errorEmail": "Introduce una dirección de correo electrónico válida",
+    "subject": "Contacto desde la web"
   },
   "about": {
     "title": "Quiénes somos",
@@ -81,6 +82,7 @@
       "Teórica con profesor titulado.",
       "Claridad y transparencia de principio a fin (precios y horarios claros).",
       "Que el alumno se sienta cómodo y disfrute aprendiendo a conducir."
-    ]
+    ],
+    "imageAlt": "Vehículos de Autoescola Xarau"
   }
 }

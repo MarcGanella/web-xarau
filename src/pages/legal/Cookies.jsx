@@ -11,7 +11,7 @@ export default function Cookies() {
     >
       <h1>{t("footer.cookies")}</h1>
       <p style={{ marginTop: "16px", color: "var(--muted-500)" }}>
-        Contenido pendiente
+        {t("legal.pending")}
       </p>
       <Link
         to="/"
@@ -21,7 +21,7 @@ export default function Cookies() {
           color: "var(--brand-600)",
         }}
       >
-        ← Volver al inicio
+        {t("legal.backHome")}
       </Link>
     </div>
   );

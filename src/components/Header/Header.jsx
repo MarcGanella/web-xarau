@@ -1,7 +1,6 @@
 import { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { IoLanguageOutline } from "react-icons/io5"; // icono de idioma
 import logo from "../../assets/xarau-logo.png";
 import menuIcon from "../../assets/menu.png";
 import "./header.css";
@@ -9,7 +8,8 @@ const LANG_ICON_SRC = `${import.meta.env.BASE_URL}tierra.png`;
 
 export default function Header() {
   const [open, setOpen] = useState(false);
-  const { pathname, hash } = useLocation();
+  const { pathname, search, hash } = useLocation();
+  const navigate = useNavigate();
   const { t, i18n } = useTranslation("common");
 
   const isActive = (path) =>
@@ -18,7 +18,12 @@ export default function Header() {
 
   const changeLang = (lng) => {
     i18n.changeLanguage(lng);
-    localStorage.setItem("i18nextLng", lng);
+    const params = new URLSearchParams(search);
+    if (params.has("lang")) {
+      params.set("lang", lng);
+      navigate({ pathname, search: params.toString(), hash }, { replace: true });
+    }
+    close();
   };
 
   const lang = i18n.resolvedLanguage || "es";
@@ -44,6 +49,7 @@ export default function Header() {
             type="button"
             className={`lang ${lang === "es" ? "active" : ""}`}
             onClick={() => changeLang("es")}
+            aria-label={t("lang.spanish")}
             aria-pressed={lang === "es"}
           >
             {t("lang.es")}
@@ -53,6 +59,7 @@ export default function Header() {
             type="button"
             className={`lang ${lang === "ca" ? "active" : ""}`}
             onClick={() => changeLang("ca")}
+            aria-label={t("lang.catalan")}
             aria-pressed={lang === "ca"}
           >
             {t("lang.ca")}
@@ -61,7 +68,7 @@ export default function Header() {
 
         <button
           className="nav-toggle"
-          aria-label={open ? "Cerrar menú" : "Abrir menú"}
+          aria-label={t(open ? "menu.close" : "menu.open")}
           aria-expanded={open}
           aria-controls="site-nav"
           onClick={() => setOpen((v) => !v)}
@@ -112,10 +119,8 @@ export default function Header() {
                 <button
                   type="button"
                   className={`lang ${lang === "es" ? "active" : ""}`}
-                  onClick={() => {
-                    changeLang("es");
-                    close();
-                  }}
+                  onClick={() => changeLang("es")}
+                  aria-label={t("lang.spanish")}
                   aria-pressed={lang === "es"}
                 >
                   {t("lang.es")}
@@ -124,10 +129,8 @@ export default function Header() {
                 <button
                   type="button"
                   className={`lang ${lang === "ca" ? "active" : ""}`}
-                  onClick={() => {
-                    changeLang("ca");
-                    close();
-                  }}
+                  onClick={() => changeLang("ca")}
+                  aria-label={t("lang.catalan")}
                   aria-pressed={lang === "ca"}
                 >
                   {t("lang.ca")}

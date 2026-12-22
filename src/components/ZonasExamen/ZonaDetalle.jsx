@@ -19,13 +19,13 @@ export default function ZonaDetalle() {
             <span className="separator">/</span>
             <Link to="/zonas">{t("breadcrumb.zones")}</Link>
             <span className="separator">/</span>
-            <span>Zona no encontrada</span>
+            <span>{t("notFound.title")}</span>
           </div>
         </div>
         <div className="zona-detalle__content">
           <div className="container">
-            <h1>Zona no encontrada</h1>
-            <p>La zona que buscas no existe o ha sido eliminada.</p>
+            <h1>{t("notFound.title")}</h1>
+            <p>{t("notFound.description")}</p>
             <div className="zona-detalle__back">
               <Link to="/zonas" className="btn">
                 {t("backButton")}
@@ -83,7 +83,7 @@ export default function ZonaDetalle() {
 
           <section className="zona-detalle__section">
             <h2 className="zona-detalle__street">{zona.descripcion}</h2>
-            <p>{zona.descripcionCorta}</p>
+            <p>{t(zona.descripcionCorta)}</p>
             {zona.infoUrl && (
               <a
                 href={zona.infoUrl}
@@ -91,7 +91,7 @@ export default function ZonaDetalle() {
                 rel="noopener noreferrer"
                 className="btn btn-info"
               >
-                Más información
+                {t("moreInfo")}
               </a>
             )}
           </section>
@@ -105,7 +105,10 @@ export default function ZonaDetalle() {
             <div className="gallery-grid">
               {images.map((img, i) => (
                 <div key={i} className="gallery-item">
-                  <img src={img} alt={`${zona.nombre} - ${i + 1}`} />
+                  <img
+                    src={img}
+                    alt={t("galleryAlt", { zone: zona.nombre, number: i + 1 })}
+                  />
                 </div>
               ))}
             </div>

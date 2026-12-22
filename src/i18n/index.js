@@ -29,24 +29,24 @@ const resources = {
 i18n
   .use(LanguageDetector)
   .use(initReactI18next)
+  .on("languageChanged", (language) => {
+    document.documentElement.lang = language;
+  })
   .init({
     resources,
+    supportedLngs: ["es", "ca"],
     fallbackLng: "es",
-    lng: "es",
     ns: ["common", "home", "zones", "zoneDetail"],
     defaultNS: "common",
     interpolation: { escapeValue: false },
     detection: {
-      // orden de detección: ?lang=ca | localStorage | navigator
-      order: ["querystring", "localStorage", "navigator"],
+      // Al entrar, ?lang= tiene prioridad sobre la preferencia guardada.
+      order: ["querystring", "localStorage"],
       lookupQuerystring: "lang",
       caches: ["localStorage"],
+      convertDetectedLanguage: (language) =>
+        language.toLowerCase() === "ca" ? "ca" : "es",
     },
   });
-
-// Mantén <html lang="..."> actualizado:
-i18n.on("languageChanged", (lng) => {
-  document.documentElement.setAttribute("lang", lng || "es");
-});
 
 export default i18n;

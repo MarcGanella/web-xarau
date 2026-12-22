@@ -34,7 +34,7 @@ export default function Footer() {
             >
               <img
                 src={zonasDeExamenImg}
-                alt="Zonas de examen"
+                alt={t("menu.zones")}
                 className="footer__partner-img"
               />
             </a>
@@ -42,7 +42,7 @@ export default function Footer() {
         </div>
 
         <div className="footer__copyright">
-          <p>© {new Date().getFullYear()} Autoescuela XARAU</p>
+          <p>{t("footer.copyright", { year: new Date().getFullYear() })}</p>
         </div>
       </div>
     </footer>

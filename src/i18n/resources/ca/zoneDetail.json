@@ -16,11 +16,37 @@
   },
   "dgtLinks": {
     "title": "Enllaços de la DGT",
-    "safety": "Consells seguretat vial",
+    "safety": "Consells de seguretat viària",
     "test": "Test d'examen",
-    "qualification": "Qualificació examen teòric",
-    "points": "Permís per PUNTS",
+    "qualification": "Nota de l’examen teòric",
+    "points": "Permís per punts",
     "app": "Aplicació per a mòbil de la DGT"
   },
-  "backButton": "← Tornar a Zones d'examen"
+  "backButton": "← Torna a les zones d’examen",
+  "notFound": {
+    "title": "No s’ha trobat la zona",
+    "description": "La zona que busques no existeix o s’ha eliminat."
+  },
+  "moreInfo": "Més informació",
+  "galleryAlt": "{{zone}} · Imatge {{number}}",
+  "descriptions": {
+    "zona-1-sants": "Zona cèntrica de Barcelona amb molt de trànsit. Hi trobaràs rotondes complexes, semàfors i carrers estrets típics de la ciutat.",
+    "zona-1bis-trafico": "Zona per practicar la conducció amb trànsit urbà intens. Ideal per fer maniobres en entorns amb molts vehicles i vianants.",
+    "zona-2-pedralbes": "Zona residencial amb avingudes amples i centres escolars. El trànsit és moderat i cal parar especial atenció a la senyalització de les zones escolars.",
+    "zona-3-maranon": "Circuit amb trams urbans i interurbans per practicar incorporacions a vies ràpides, canvis de carril i sortides.",
+    "zona-4-poble-sec": "Zona amb pendents pronunciats i revolts tancats. Ideal per practicar el control del vehicle en terrenys irregulars.",
+    "zona-6-montjuic": "Recorregut que combina zones industrials i comercials amb desnivells importants i accessos a polígons.",
+    "zona-7-la-maquinista": "Zona moderna amb grans avingudes, rotondes amples i accessos a centres comercials amb molt de trànsit.",
+    "zona-1-mancomunitat": "Zona interurbana amb carreteres comarcals. Inclou incorporacions a vies ràpides i trams amb el trànsit moderat propi del Vallès.",
+    "zona-3-parc-catalunya": "Zona urbana amb molt de trànsit els dies de partit. Per practicar l’estacionament i la circulació en entorns complexos.",
+    "zona-4-els-merinals": "Zona residencial tranquil·la amb carrers estrets i rotondes petites. Ideal per practicar maniobres de precisió.",
+    "zona-7-terrassa": "Circuit que connecta Sabadell i Terrassa. Inclou trams de carretera comarcal i l’entrada al nucli urbà.",
+    "zona-8-barbera": "Zona industrial i comercial amb avingudes amples. Per practicar incorporacions, canvis de carril i la circulació per rotondes grans.",
+    "zona-avellaneda": "Zona residencial de Girona amb carrers tranquils i poc trànsit. Ideal per a les primeres pràctiques.",
+    "zona-celra": "Recorregut que combina el nucli urbà de Celrà amb l’accés des de Girona. Inclou rotondes i vies interurbanes.",
+    "zona-fontajau": "Zona esportiva i comercial amb molt d’espai per aparcar i avingudes modernes. El trànsit varia segons els esdeveniments.",
+    "zona-sant-julia": "Circuit interurbà amb revolts pronunciats i pendents. Ideal per practicar la conducció per carreteres secundàries.",
+    "zona-montjuic": "Zona elevada amb pendents importants i vistes panoràmiques. Cal controlar bé l’embragatge i el fre.",
+    "zona-palau": "Recorregut al costat d’instal·lacions olímpiques, amb avingudes amples i rotondes ben senyalitzades. Trànsit moderat."
+  }
 }

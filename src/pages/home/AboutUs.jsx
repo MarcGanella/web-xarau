@@ -58,7 +58,7 @@ export default function AboutUs() {
           <div className="about-us__media">
             <img
               src={xarauCars}
-              alt="Autoescola XARAU"
+              alt={t("about.imageAlt")}
               loading="lazy"
               decoding="async"
             />

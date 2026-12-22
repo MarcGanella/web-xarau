@@ -2,17 +2,30 @@
   "menu": {
     "about": "Qui som?",
     "prices": "Preus",
-    "zones": "Zones d'examen"
+    "zones": "Zones d'examen",
+    "open": "Obre el menú",
+    "close": "Tanca el menú"
   },
   "brand": "Autoescola Xarau",
   "lang": {
     "es": "ES",
-    "ca": "CA"
+    "ca": "CA",
+    "spanish": "Castellà",
+    "catalan": "Català"
   },
   "footer": {
+    "copyright": "© {{year}} Autoescola XARAU",
     "privacy": "Política de privacitat",
     "legal": "Nota legal",
     "cookies": "Cookies",
     "returns": "Política de compres i devolucions"
+  },
+  "legal": {
+    "pending": "Contingut pendent",
+    "backHome": "← Torna a l’inici"
+  },
+  "map": {
+    "unavailable": "Mapa no disponible",
+    "title": "Mapa de la ubicació de {{address}}"
   }
 }

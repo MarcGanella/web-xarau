@@ -24,18 +24,18 @@ export default function Contactar() {
   const validateForm = () => {
     const newErrors = {};
     if (!formData.nombre.trim()) {
-      newErrors.nombre = t("contactForm.errorRequired");
+      newErrors.nombre = "contactForm.errorRequired";
     }
     if (!formData.telefono.trim()) {
-      newErrors.telefono = t("contactForm.errorRequired");
+      newErrors.telefono = "contactForm.errorRequired";
     }
     if (!formData.email.trim()) {
-      newErrors.email = t("contactForm.errorRequired");
+      newErrors.email = "contactForm.errorRequired";
     } else if (!/\S+@\S+\.\S+/.test(formData.email)) {
-      newErrors.email = t("contactForm.errorEmail");
+      newErrors.email = "contactForm.errorEmail";
     }
     if (!formData.mensaje.trim()) {
-      newErrors.mensaje = t("contactForm.errorRequired");
+      newErrors.mensaje = "contactForm.errorRequired";
     }
     return newErrors;
   };
@@ -48,13 +48,15 @@ export default function Contactar() {
       return;
     }
 
-    const subject = `Contacto web - ${formData.nombre}`;
-    const body = `Nombre: ${formData.nombre}
-Teléfono: ${formData.telefono}
-Email: ${formData.email}
-
-Mensaje:
-${formData.mensaje}`;
+    const subject = `${t("contactForm.subject")} - ${formData.nombre}`;
+    const body = [
+      `${t("contactForm.name")}: ${formData.nombre}`,
+      `${t("contactForm.phone")}: ${formData.telefono}`,
+      `${t("contactForm.email")}: ${formData.email}`,
+      "",
+      `${t("contactForm.message")}:`,
+      formData.mensaje,
+    ].join("\n");
 
     window.location.href = `mailto:autoescolaxarau@gmail.com?subject=${encodeURIComponent(
       subject,
@@ -90,7 +92,7 @@ ${formData.mensaje}`;
               />
               {errors.nombre && (
                 <span id="nombre-error" className="form-error">
-                  {errors.nombre}
+                  {t(errors.nombre)}
                 </span>
               )}
             </div>
@@ -115,7 +117,7 @@ ${formData.mensaje}`;
               />
               {errors.telefono && (
                 <span id="telefono-error" className="form-error">
-                  {errors.telefono}
+                  {t(errors.telefono)}
                 </span>
               )}
             </div>
@@ -138,7 +140,7 @@ ${formData.mensaje}`;
               />
               {errors.email && (
                 <span id="email-error" className="form-error">
-                  {errors.email}
+                  {t(errors.email)}
                 </span>
               )}
             </div>
@@ -161,7 +163,7 @@ ${formData.mensaje}`;
               />
               {errors.mensaje && (
                 <span id="mensaje-error" className="form-error">
-                  {errors.mensaje}
+                  {t(errors.mensaje)}
                 </span>
               )}
             </div>

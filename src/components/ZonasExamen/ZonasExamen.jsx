@@ -28,6 +28,7 @@ export default function ZonasExamen() {
             <input
               type="text"
               placeholder={t("searchPlaceholder")}
+              aria-label={t("searchPlaceholder")}
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="search-input"
@@ -37,19 +38,19 @@ export default function ZonasExamen() {
                 className={`city-filter-btn ${selectedCity === "barcelona" ? "active" : ""}`}
                 onClick={() => setSelectedCity("barcelona")}
               >
-                Zonas Barcelona
+                {t("cities.barcelona")}
               </button>
               <button
                 className={`city-filter-btn ${selectedCity === "sabadell" ? "active" : ""}`}
                 onClick={() => setSelectedCity("sabadell")}
               >
-                Zonas Sabadell
+                {t("cities.sabadell")}
               </button>
               <button
                 className={`city-filter-btn ${selectedCity === "girona" ? "active" : ""}`}
                 onClick={() => setSelectedCity("girona")}
               >
-                Zonas Girona
+                {t("cities.girona")}
               </button>
             </div>
           </div>

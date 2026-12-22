@@ -21,7 +21,7 @@
       },
       {
         "h": "Mitjans i instal·lacions",
-        "p": "Tot el necessari per aprendre més ràpid i amb comoditat."
+        "p": "Tot el que necessites per aprendre més de pressa i amb comoditat."
       },
       {
         "h": "Intensius de teòrica",
@@ -36,9 +36,9 @@
   "exams": {
     "title": "Exàmens per al permís de cotxe (B)",
     "what": {
-      "h": "En què consisteix?",
+      "h": "En què consisteixen?",
       "items": [
-        "Examen teòric: 30 preguntes, màxim 3 errors, 30 minuts.",
+        "Examen teòric: 30 preguntes, un màxim de 3 errors i 30 minuts.",
         "Examen de circulació: en vies obertes, demostrant coneixements i aptituds per conduir amb seguretat."
       ]
     },
@@ -51,12 +51,12 @@
     }
   },
   "contact": {
-    "title": "Informa't! Contacta amb nosaltres",
-    "p": "Estem a la teva disposició per a dubtes sobre cursos, horaris o preus.",
+    "title": "Informa’t! Contacta amb nosaltres",
+    "p": "Som a la teva disposició per resoldre dubtes sobre cursos, horaris o preus.",
     "address": "C/ Magí Ramentol, 13 · 08191 Rubí",
-    "addressLabel": "Direcció",
+    "addressLabel": "Adreça",
     "phoneLabel": "Telèfon",
-    "emailLabel": "Email",
+    "emailLabel": "Correu electrònic",
     "hoursLabel": "Horari",
     "callNow": "Truca ara",
     "contactButton": "Contacta"
@@ -66,21 +66,23 @@
     "subtitle": "Omple el formulari i ens posarem en contacte amb tu el més aviat possible.",
     "name": "Nom",
     "phone": "Telèfon",
-    "email": "Email",
+    "email": "Correu electrònic",
     "message": "Missatge",
-    "submit": "Enviar missatge",
-    "success": "S'ha obert el teu client de correu. Si us plau, envia el missatge des d'allà.",
+    "submit": "Envia el missatge",
+    "success": "S’ha obert l’aplicació de correu. Envia el missatge des d’allà.",
     "errorRequired": "Aquest camp és obligatori",
-    "errorEmail": "Introdueix un email vàlid"
+    "errorEmail": "Introdueix una adreça de correu electrònic vàlida",
+    "subject": "Contacte des del web"
   },
   "about": {
     "title": "Qui som",
-    "p1": "A Autoescola XARAU comptem amb més de 30 anys d’experiència formant conductors. Des de 2018 som al carrer Magí Ramentol 13, davant del Mercat Municipal de Rubí. Som la segona i tercera generació d’aquesta empresa familiar, amb un objectiu clar:",
+    "p1": "A l’Autoescola XARAU fa més de 30 anys que formem conductors. Des del 2018 som al carrer Magí Ramentol, 13, davant del Mercat Municipal de Rubí. Som la segona i la tercera generació d’aquesta empresa familiar, amb un objectiu clar:",
     "bullets": [
       "Ensenyament de qualitat i alt percentatge d’aprovats a la primera.",
       "Teòrica amb professor titulat.",
       "Claredat i transparència de principi a fi (preus i horaris clars).",
       "Que l’alumne se senti còmode i gaudeixi aprenent a conduir."
-    ]
+    ],
+    "imageAlt": "Vehicles de l’Autoescola Xarau"
   }
 }
